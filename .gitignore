@@ -1,12 +1,8 @@
 
-# Large source dataset
 UC04_Agriculture_Unclean_500k.json
-
-# Generated data
+data/outputs/*.parquet
 data/raw/
 data/processed/
-data/outputs/*.parquet
-
 # Python
 __pycache__/
 *.pyc
