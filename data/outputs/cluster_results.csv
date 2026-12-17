@@ -1,0 +1,5 @@
+cluster_id,cluster_label,count,pct_of_eligible,queue_selected_pct,mean_stress_prob,mean_pred_yield_loss,mean_soil_moisture,mean_canopy_index,mean_air_temp_c,mean_rainfall_mm,mean_growth_day,mean_patch_mean,mean_centroid_dist
+-1,OUTLIER_NO_STABLE_GROUP,11711,2.53,51.35,0.3175,5.6269,26.5001,0.5739,26.5128,9.4177,55.4057,150.2795,2.0806
+0,Depleted Moisture & Canopy (High Risk),106329,22.96,59.16,0.3687,6.074,23.8125,0.5274,26.517,9.3271,55.5256,159.7938,1.0284
+1,Healthy High-Moisture & Canopy (Low Risk),185964,40.16,0.0,0.1225,1.0291,37.6374,0.7702,26.5305,9.3146,53.4034,119.8664,0.9743
+2,Transitional Moisture & Canopy (Moderate Risk),159078,34.35,0.34,0.2438,2.9933,30.7622,0.6501,26.4716,9.3449,53.5725,139.1752,0.9731

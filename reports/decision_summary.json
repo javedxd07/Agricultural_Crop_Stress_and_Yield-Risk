@@ -1,0 +1,91 @@
+{
+  "executive_view": {
+    "raw_delivered_objects": 500000,
+    "exact_duplicates_removed": 6749,
+    "unresolved_quarantined": 5094,
+    "outside_decision_view": 25075,
+    "eligible_observations": 463082,
+    "field_review_queue_selected": 69462,
+    "capacity_used_pct": 14.9999
+  },
+  "cost_parameters": {
+    "visit_cost": 1.0,
+    "false_alarm_extra_cost": 4.0,
+    "missed_stress_cost": 60.0,
+    "break_even_probability": 0.078125,
+    "eligible_above_breakeven": 448163,
+    "queue_cutoff_probability": 0.351027,
+    "queue_cutoff_expected_savings": 17.4657
+  },
+  "validated_uncertainty_intervals": {
+    "conformal_90_yield_loss_radii_val_fit": {
+      "low_risk": 1.3687,
+      "med_risk": 9.052,
+      "high_risk": 12.1113
+    },
+    "conformal_90_test_empirical_coverage_pct": 89.81,
+    "wilson_95_stress_deciles_covered_on_test": "6/10"
+  },
+  "offline_test_cost_benchmark": [
+    {
+      "policy": "1. Never Visit (0%)",
+      "capacity_feasible": true,
+      "visits": 0,
+      "visit_pct": 0.0,
+      "stress_caught_tp": 0,
+      "stress_recall_pct": 0.0,
+      "false_alarms_fp": 0,
+      "missed_stress_fn": 15472,
+      "total_cost": 928320,
+      "cost_per_obs": 13.685
+    },
+    {
+      "policy": "2. Random 15% Queue",
+      "capacity_feasible": true,
+      "visits": 10175,
+      "visit_pct": 15.0,
+      "stress_caught_tp": 2286,
+      "stress_recall_pct": 14.78,
+      "false_alarms_fp": 7889,
+      "missed_stress_fn": 13186,
+      "total_cost": 832891,
+      "cost_per_obs": 12.278
+    },
+    {
+      "policy": "3. AGROGUARD Top-15% Expected Savings",
+      "capacity_feasible": true,
+      "visits": 10175,
+      "visit_pct": 15.0,
+      "stress_caught_tp": 4175,
+      "stress_recall_pct": 26.98,
+      "false_alarms_fp": 6000,
+      "missed_stress_fn": 11297,
+      "total_cost": 711995,
+      "cost_per_obs": 10.496
+    },
+    {
+      "policy": "4. Naive Break-Even (>7.81%, Infeasible)",
+      "capacity_feasible": false,
+      "visits": 65571,
+      "visit_pct": 96.66,
+      "stress_caught_tp": 15311,
+      "stress_recall_pct": 98.96,
+      "false_alarms_fp": 50260,
+      "missed_stress_fn": 161,
+      "total_cost": 276271,
+      "cost_per_obs": 4.073
+    }
+  ],
+  "clustering": {
+    "features": [
+      "soil_moisture_pct",
+      "canopy_index",
+      "roll3_past_soil_moisture_pct",
+      "roll3_past_canopy_index"
+    ],
+    "chosen_k": 3,
+    "silhouette_k3_train_sample": 0.3508,
+    "outlier_distance_threshold_p975": 1.8266,
+    "outlier_count": 11711
+  }
+}

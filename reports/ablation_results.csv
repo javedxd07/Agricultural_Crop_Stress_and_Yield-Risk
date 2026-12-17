@@ -1,0 +1,5 @@
+feature_set,n_features,val_roc_auc,val_pr_auc,val_brier,val_rmse,val_mae,val_r2
+1. Numerical Sensors Only,5,0.6699,0.3498,0.163,5.5697,4.1496,0.1273
+2. Numerical + Historical,18,0.6787,0.3592,0.1618,5.5264,4.1049,0.1408
+3. Numerical + Historical + Canopy,25,0.6794,0.3591,0.1618,5.5232,4.1115,0.1418
+4. Full Safe Feature Set,42,0.6798,0.3598,0.1617,5.5231,4.1005,0.1418

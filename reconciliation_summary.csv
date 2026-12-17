@@ -1,0 +1,7 @@
+stage,count,pct_of_delivered,artifact
+1. Raw Delivered Objects,500000,100.0,UC04_Agriculture_Unclean_500k.json
+2a. Unresolved Conflict Records (Quarantined),5094,1.0188,unresolved_records.parquet
+2b. Exact Duplicates Removed,6749,1.3498,Dropped after conflict quarantine
+3. Outside Decision View (Invalid Metadata),25075,5.015,outside_decision_view.parquet
+4. Eligible Observations (Final Clean View),463082,92.6164,eligible_observations.parquet
+CHECK: Eligible + Unresolved + Outside + Exact Dups,500000,100.0,EXACT_MATCH_500000

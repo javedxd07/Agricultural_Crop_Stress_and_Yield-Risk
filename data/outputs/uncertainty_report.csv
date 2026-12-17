@@ -1,0 +1,16 @@
+scope,indicator,count,pct_of_scope
+Pipeline (Quarantined),unresolved_conflicting_deliveries,5094,100.0
+Pipeline (Excluded),outside_decision_view_invalid_metadata,25075,100.0
+"Eligible (463,082)",flag_missing_sensor,10644,2.299
+"Eligible (463,082)",flag_sentinel_or_oob_sensor,10846,2.342
+"Eligible (463,082)",flag_missing_patch,361761,78.12
+"Eligible (463,082)",flag_malformed_patch,10963,2.367
+"Eligible (463,082)",flag_short_plot_history,58800,12.698
+"Eligible (463,082)",flag_prompt_injection_present,5267,1.137
+"Eligible (463,082)",flag_ood_warning,4638,1.002
+"Eligible (463,082)",flag_missing_or_invalid_prediction,0,0.0
+Eligible Tier,uncertainty_level_LOW,67525,14.582
+Eligible Tier,uncertainty_level_MODERATE,358671,77.453
+Eligible Tier,uncertainty_level_HIGH,36886,7.965
+Conformal Validation (Test),yield_loss_90pct_conformal_coverage_pct,69391,89.81
+Wilson 95% Validation (Test),stress_prob_deciles_covered_of_10,6,60.0

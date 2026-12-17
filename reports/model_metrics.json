@@ -1,0 +1,156 @@
+{
+  "selected_classifier": "LGBM_Tuned_31",
+  "selected_regressor": "LGBM_Reg_Tuned_31",
+  "calibration_method": "Uncalibrated",
+  "classification_comparison_val": [
+    {
+      "model": "LogisticRegression (balanced)",
+      "accuracy": 0.6423,
+      "precision": 0.3349,
+      "recall": 0.607,
+      "f1": 0.4316,
+      "roc_auc": 0.6794,
+      "pr_auc": 0.3591,
+      "brier": 0.2247,
+      "fit_sec": 0.6
+    },
+    {
+      "model": "RandomForest (balanced)",
+      "accuracy": 0.6275,
+      "precision": 0.3287,
+      "recall": 0.6373,
+      "f1": 0.4337,
+      "roc_auc": 0.6789,
+      "pr_auc": 0.3597,
+      "brier": 0.2201,
+      "fit_sec": 13.6
+    },
+    {
+      "model": "LightGBM Baseline",
+      "accuracy": 0.7764,
+      "precision": 0.5407,
+      "recall": 0.0048,
+      "f1": 0.0095,
+      "roc_auc": 0.6785,
+      "pr_auc": 0.359,
+      "brier": 0.1619,
+      "fit_sec": 1.9
+    },
+    {
+      "model": "LGBM_Tuned_31 (best_iter=127)",
+      "accuracy": 0.7763,
+      "precision": 0.5778,
+      "recall": 0.0017,
+      "f1": 0.0034,
+      "roc_auc": 0.6798,
+      "pr_auc": 0.3598,
+      "brier": 0.1617,
+      "fit_sec": 2.3
+    },
+    {
+      "model": "LGBM_Tuned_63 (best_iter=120)",
+      "accuracy": 0.7762,
+      "precision": 0.5,
+      "recall": 0.0037,
+      "f1": 0.0073,
+      "roc_auc": 0.6794,
+      "pr_auc": 0.3596,
+      "brier": 0.1618,
+      "fit_sec": 2.8
+    },
+    {
+      "model": "LGBM_Tuned_31_Balanced (best_iter=1000)",
+      "accuracy": 0.6245,
+      "precision": 0.3276,
+      "recall": 0.6441,
+      "f1": 0.4343,
+      "roc_auc": 0.677,
+      "pr_auc": 0.3566,
+      "brier": 0.221,
+      "fit_sec": 8.4
+    }
+  ],
+  "regression_comparison_val": [
+    {
+      "model": "RandomForest Regressor",
+      "mae": 4.0972,
+      "rmse": 5.5277,
+      "r2": 0.1404,
+      "pred_min": 0.1509,
+      "pred_max": 11.6616,
+      "fit_sec": 46.8
+    },
+    {
+      "model": "LightGBM Baseline Regressor",
+      "mae": 4.0958,
+      "rmse": 5.5244,
+      "r2": 0.1414,
+      "pred_min": -0.2121,
+      "pred_max": 14.3142,
+      "fit_sec": 1.6
+    },
+    {
+      "model": "LGBM_Reg_Tuned_31 (best_iter=136)",
+      "mae": 4.1005,
+      "rmse": 5.5231,
+      "r2": 0.1418,
+      "pred_min": 0.4151,
+      "pred_max": 12.2193,
+      "fit_sec": 1.8
+    },
+    {
+      "model": "LGBM_Reg_Tuned_63 (best_iter=137)",
+      "mae": 4.0992,
+      "rmse": 5.5235,
+      "r2": 0.1417,
+      "pred_min": 0.3852,
+      "pred_max": 12.8836,
+      "fit_sec": 2.4
+    }
+  ],
+  "final_classification_val": {
+    "model": "Validation (Calibrated)",
+    "accuracy": 0.7763,
+    "precision": 0.5778,
+    "recall": 0.0017,
+    "f1": 0.0034,
+    "roc_auc": 0.6798,
+    "pr_auc": 0.3598,
+    "brier": 0.1617,
+    "fit_sec": 0.0
+  },
+  "final_classification_test": {
+    "model": "Test (Calibrated)",
+    "accuracy": 0.7719,
+    "precision": 0.4571,
+    "recall": 0.001,
+    "f1": 0.0021,
+    "roc_auc": 0.6764,
+    "pr_auc": 0.36,
+    "brier": 0.1642,
+    "fit_sec": 0.0
+  },
+  "final_regression_val": {
+    "model": "Validation",
+    "mae": 4.1005,
+    "rmse": 5.5231,
+    "r2": 0.1418,
+    "pred_min": 0.4151,
+    "pred_max": 12.2193,
+    "fit_sec": 0.0
+  },
+  "final_regression_test": {
+    "model": "Test",
+    "mae": 4.1562,
+    "rmse": 5.5833,
+    "r2": 0.1424,
+    "pred_min": 0.4064,
+    "pred_max": 12.9483,
+    "fit_sec": 0.0
+  },
+  "calibration_val_oof_brier": {
+    "raw": 0.161739,
+    "platt": 0.161748,
+    "isotonic": 0.161846
+  }
+}

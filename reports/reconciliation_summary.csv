@@ -1,0 +1,6 @@
+stage,count,pct
+1. Original Raw Delivered Records,500000,100.0
+2a. Unresolved Conflicting Records,5094,1.0188
+2b. Exact Duplicates Removed,6749,1.3498
+3. Outside Decision View,25075,5.015
+4. Eligible Records,463082,92.6164
