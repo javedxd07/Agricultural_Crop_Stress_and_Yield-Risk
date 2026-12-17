@@ -1,0 +1,15 @@
+
+# Large source dataset
+UC04_Agriculture_Unclean_500k.json
+
+# Generated data
+data/raw/
+data/processed/
+data/outputs/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
